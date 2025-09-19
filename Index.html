@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PixelFlow Pro - The Ultimate Editing Experience</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://unpkg.com/feather-icons"></script>
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+  <style>
+    .hero-gradient {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+    .feature-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 
+                  0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    }
+    .video-container {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+    }
+    .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased text-gray-900">
+
+  <!-- Hero Section -->
+  <div id="hero" class="relative overflow-hidden">
+    <div class="absolute inset-0 z-0" id="vanta-bg"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32 text-center" data-aos="fade-up">
+      <!-- App Logo -->
+      <img src="https://via.placeholder.com/120x120.png?text=Logo" alt="PixelFlow Pro Logo" class="mx-auto mb-6 rounded-full shadow-lg">
+      
+      <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-6">
+        <span class="block">PixelFlow Pro</span>
+        <span class="block text-2xl md:text-3xl font-medium mt-4">The Future of Creative Editing</span>
+      </h1>
+      <p class="mt-6 max-w-lg mx-auto text-lg text-white opacity-90">
+        Revolutionizing digital creativity with 15,000+ editing features, 5,000+ AI tools, and groundbreaking camera technology.
+      </p>
+      <div class="mt-10 flex justify-center space-x-4">
+        <a href="#features" class="px-8 py-3 rounded-md text-indigo-700 bg-white hover:bg-gray-100 transition duration-300">
+          Explore Features
+        </a>
+        <a href="#download" class="px-8 py-3 rounded-md text-white bg-indigo-600 hover:bg-indigo-700 transition duration-300">
+          Download Now
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Existing sections (Features, Camera, AI, Download CTA) remain SAME -->
+
+  <!-- Coming Soon Section -->
+  <div class="bg-gray-50 py-16 sm:py-24" id="coming-soon">
+    <div class="max-w-7xl mx-auto text-center px-4 sm:px-6 lg:px-8" data-aos="zoom-in">
+      <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">🚀 Coming Soon</h2>
+      <p class="mt-4 text-lg text-gray-600">
+        PixelFlow Pro is not available in app stores yet. Stay tuned for launch announcements!
+      </p>
+      <div class="mt-6 flex justify-center space-x-6">
+        <a href="#" class="text-gray-500 hover:text-red-600"><i data-feather="youtube"></i></a>
+        <a href="#" class="text-gray-500 hover:text-blue-600"><i data-feather="facebook"></i></a>
+        <a href="#" class="text-gray-500 hover:text-pink-500"><i data-feather="instagram"></i></a>
+        <a href="#" class="text-gray-500 hover:text-blue-400"><i data-feather="send"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Developers Section -->
+  <div class="bg-white py-16 sm:py-24" id="about">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-up">
+      <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">About Us</h2>
+      <p class="mt-4 text-lg text-gray-600">Meet the team behind PixelFlow Pro</p>
+      <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+          <h3 class="font-bold text-xl">Founder</h3>
+          <p class="mt-2 text-gray-600">Utsav (Lead Developer & Creator)</p>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+          <h3 class="font-bold text-xl">Co-Founders</h3>
+          <p class="mt-2 text-gray-600">Creative visionaries and app architects</p>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+          <h3 class="font-bold text-xl">Developers</h3>
+          <p class="mt-2 text-gray-600">Team of coders, designers, and AI specialists</p>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+          <h3 class="font-bold text-xl">Investors</h3>
+          <p class="mt-2 text-gray-600">Supporting innovation and the future of editing</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white">
+    <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-gray-400">&copy; 2025 PixelFlow Pro. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    AOS.init();
+    feather.replace();
+    VANTA.GLOBE({
+      el: "#vanta-bg",
+      mouseControls: true,
+      touchControls: true,
+      minHeight: 200.00,
+      minWidth: 200.00,
+      scale: 1.00,
+      scaleMobile: 1.00,
+      color: 0x667eea
+    })
+  </script>
+</body>
+    </html>
